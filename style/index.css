@@ -1,0 +1,140 @@
+.top-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.custom-search {
+  display: flex;
+  gap: 10px;
+}
+
+.custom-search select,
+.custom-search input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.bottom {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+#postsTable tbody tr {
+  cursor: pointer;
+}
+
+.read-check {
+  cursor: pointer;
+}
+
+.id-cell, .id-text {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+table.dataTable thead .dt-column-order::before,
+table.dataTable thead .dt-column-order::after {
+  display: none !important;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-read, .btn-view {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.btn-read {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.btn-read.is-read {
+  background: #d4edda;
+  color: #155724;
+}
+
+.btn-view {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.btn-view:hover {
+  background: #99caff;
+}
+
+.btn-read:hover {
+  background: #d6d6d6;
+}
+
+.btn-read.is-read:hover {
+  background: #c3e6cb;
+}
+
+.btn-sort {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0 4px;
+  color: #666;
+  vertical-align: middle;
+}
+
+.btn-sort:hover {
+  color: #000;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+}
+
+.modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+}
+
+.close-btn {
+  cursor: pointer;
+}/*# sourceMappingURL=index.css.map */
